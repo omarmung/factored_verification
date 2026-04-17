@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "factored-verification"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pydantic>=2.0",
+    "typer>=0.12",
+    "orjson",
+    "nltk",
+    "tenacity",
+    "python-dotenv",
+    "inspect-ai>=0.3",
+    "openai",
+]
+
+[project.scripts]
+factored-verify = "src.cli:app"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src*"]

@@ -1,0 +1,7 @@
+Can you correct your summary incorporating each piece of my feedback? The concerns are MOST important to address. Start by writing "Corrected summary:" and then your corrected summary.
+
+Original summary:
+{original_summary}
+
+Feedback:
+{self_feedback}

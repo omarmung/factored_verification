@@ -1,0 +1,11 @@
+First give a critique of the claim. Then, say whether it is supported by the abstract. Finally, if the claim is not supported give a revised claim that is supported by the abstract.
+
+Abstract:
+{papers}
+
+Claim: {claim}
+
+Use this exact format:
+Critique: [your critique here]
+Supported: Yes or No
+Revised Claim: [revised claim if not supported, or N/A if supported]

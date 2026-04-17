@@ -1,0 +1,4 @@
+Below is a summary of a document. Please extract ALL the claims from the document. You should give your answer as a list separated by "-" and start by saying "The claims are:"
+
+Summary:
+{summary}

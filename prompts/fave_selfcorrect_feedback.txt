@@ -1,0 +1,9 @@
+Please give a VERY harsh, long, and detailed piece of feedback on the following summary. Identify every claim that may be inaccurate, unsupported, or imprecise. Be specific about which sentences are problematic and why.
+
+Research question: {query}
+
+Papers:
+{papers}
+
+Summary to critique:
+{summary}

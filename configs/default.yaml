@@ -1,0 +1,14 @@
+models:
+  default: openai/gpt-4o
+  judge: openai/gpt-4o
+  reviser: openai/gpt-4o
+
+halueval:
+  train_fraction: 0.05
+  test_fraction: 0.20
+  seed: 42
+
+fave:
+  concurrency: 5
+  max_retries: 3
+  prompt_version: v1

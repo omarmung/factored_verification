@@ -1,0 +1,9 @@
+Below is a claim and a document. Check that the claim is supported by the document. If it is, say "Yes". If it is not, say "No".
+
+Document:
+{document}
+
+Claim:
+{claim}
+
+Reason step by step, quoting relevant parts of the document. Then on a new line state your answer as exactly "Yes" or "No". Then on the next line state your confidence as "Confidence: X.XX" where X.XX is a number between 0.00 and 1.00.

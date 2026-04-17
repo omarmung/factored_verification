@@ -1,0 +1,8 @@
+Write a summary of what the papers collectively say about the research question. You must cite the papers in your summary. You will only include the findings that directly answer our research question.
+
+Research question: {query}
+
+Papers:
+{papers}
+
+Cite each claim using [P1], [P2], etc. where [P1] refers to the first paper listed above. Place each citation immediately after the claim it supports.
